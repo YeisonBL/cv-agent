@@ -1,0 +1,16 @@
+# Entorno y credenciales
+.env
+cv-agent/
+
+# Hoja de vida y ofertas (datos personales)
+cv/cv.txt
+cv/oferta_*.txt
+
+# Outputs generados
+outputs/*.aux
+outputs/*.log
+outputs/*.out
+outputs/*.tex
+outputs/*.pdf
+outputs/*.txt
+historial/
